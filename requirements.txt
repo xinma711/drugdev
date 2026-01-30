@@ -1,0 +1,27 @@
+# Core dependencies
+aiohttp>=3.8.0
+pyyaml>=6.0
+numpy>=1.24.0
+
+# API clients (optional based on configuration)
+anthropic>=0.18.0
+openai>=1.0.0
+
+# Data handling
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Utilities
+tqdm>=4.65.0
+python-dateutil>=2.8.0
+
+# Chemistry (optional - install with: pip install drugdev[chemistry])
+# rdkit>=2023.3.1  # Uncomment if RDKit is needed
+
+# Visualization (optional)
+# matplotlib>=3.7.0
+# seaborn>=0.12.0
+
+# Web framework for API (optional)
+# fastapi>=0.100.0
+# uvicorn>=0.22.0
